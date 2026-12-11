@@ -24,14 +24,14 @@ Open the printed local URL in a browser. The configurator loads by default; use 
 
 ## Scripts
 
-| Command | What it does |
-|---|---|
-| `npm run dev` | Start the dev server with hot reload |
-| `npm run build` | Production build into `dist/` (both views) |
-| `npm run preview` | Serve the production build locally |
-| `npm run lint` | Run ESLint over the project |
-| `npm run lint:fix` | Run ESLint and auto-fix what it can |
-| `npm run format` | Format the codebase with Prettier |
+| Command            | What it does                               |
+| ------------------ | ------------------------------------------ |
+| `npm run dev`      | Start the dev server with hot reload       |
+| `npm run build`    | Production build into `dist/` (both views) |
+| `npm run preview`  | Serve the production build locally         |
+| `npm run lint`     | Run ESLint over the project                |
+| `npm run lint:fix` | Run ESLint and auto-fix what it can        |
+| `npm run format`   | Format the codebase with Prettier          |
 
 ## Project structure
 
@@ -50,3 +50,5 @@ public/                Static assets (fonts)
 > `utils/constants.js` exports a single mutable `state` object that acts as the
 > source of truth. Read from it live inside functions — do not snapshot its
 > fields into module-level constants (they would freeze at load time).
+
+Made By Ashu
